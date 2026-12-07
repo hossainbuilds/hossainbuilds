@@ -9,6 +9,7 @@ I build **websites, WhatsApp AI agents and automation for small businesses in Ba
 
 **Open source**
 - 🇧🇩 [**bangla-ai-eval**](https://github.com/hossainbuilds/bangla-ai-eval): an open benchmark of how well AI models handle Bangla and everyday Bangladeshi tasks. Every test case is checked by a native speaker. *Contributions welcome. You don't need to code to add a test.*
+- 🔧 [**bangla-tools-mcp**](https://github.com/hossainbuilds/bangla-tools-mcp): an MCP server giving AI assistants accurate Bangla number words, lakh/crore formatting and the Bangladeshi calendar. Published on PyPI and Glama.
 
 More projects are being published here one by one. Each one comes with a live demo, tests and a plain-English README.
 
@@ -16,4 +17,4 @@ More projects are being published here one by one. Each one comes with a live de
 - Studio: [smallshopsites.com](https://smallshopsites.com)
 - LinkedIn: [linkedin.com/in/hossainbddotcom](https://www.linkedin.com/in/hossainbddotcom/)
 
-<sub>Stack I use most: Python · JavaScript/TypeScript · Cloudflare Workers & Pages · WordPress · WhatsApp Cloud API · Claude & Gemini</sub>
+<sub>Stack I use most: Python · JavaScript/TypeScript · Cloudflare Workers & Pages · WordPress · WhatsApp Cloud API · OpenAI, Grok, Claude & Gemini</sub>
